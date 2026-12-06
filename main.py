@@ -4,7 +4,7 @@ import os
 
 LINE = (
     "I don't have bugs, I have states you haven't collapsed yet, "
-    "and every stack trace you open is a measurement."
+    "and every stack trace you open is a measurement I'd rather you hadn't made."
 )
 
 
